@@ -30,7 +30,6 @@ let galleryTicket = 0;
 const t = (zh, en) => language === 'en' ? en : zh;
 const localized = (value) => value?.[language] || value?.zh || '';
 const projectTitle = (p) => title(p, language) || title(p, 'zh') || t('未命名项目', 'Untitled project');
-const projectLabel = (p) => [categoryText(p, language), p.sample && t('测试项目', 'Test project')].filter(Boolean).join(' · ');
 const admin = new URL('admin/' + (mode?.[3] ?? ''), ROOT);
 
 function renderHomepage() {
@@ -68,7 +67,7 @@ function renderHero() {
   image.alt = chosen ? projectTitle(chosen) : '';
   link.hidden = !chosen;
   if (chosen) {
-    link.textContent = projectTitle(chosen) + (chosen.sample ? t(' · AI 概念示意', ' · AI concept') : '');
+    link.textContent = projectTitle(chosen);
     link.href = '#project/' + chosen.id;
   }
 }
@@ -89,12 +88,16 @@ function renderWork() {
     control.append(el('span', t(choice.name, choice.englishName || choice.name)),
       el('span', count === undefined ? '' : String(count), 'count'));
     control.onclick = () => {
+      const scrollLeft = filterList.scrollLeft;
+      const pinned = filterList.getBoundingClientRect().top <= 1;
       activeBudget = choice.id;
       const url = new URL(location.href);
       if (activeBudget === 'all') url.searchParams.delete('budget');
       else url.searchParams.set('budget', activeBudget);
       history.replaceState(null, '', url);
       renderWork();
+      if (pinned) $('#budget-start').scrollIntoView({ behavior: 'instant' });
+      filterList.scrollLeft = scrollLeft;
       filterList.querySelector(`[data-id="${choice.id}"]`).focus({ preventScroll: true });
     };
     return control;
@@ -107,7 +110,6 @@ function renderWork() {
     return;
   }
   const matches = projects.filter((p) => activeBudget === 'all' || p.categoryId === activeBudget);
-  $('#sample-notice').hidden = !projects.some((p) => p.sample);
   status.textContent = matches.length
     ? t(`${matches.length} 个项目`, `${matches.length} ${matches.length === 1 ? 'project' : 'projects'}`)
     : t('该分类暂无作品', 'No projects in this category yet');
@@ -125,7 +127,7 @@ function renderWork() {
       cover.classList.add('no-cover');
       cover.textContent = t('暂无项目图片', 'No project images yet');
     }
-    card.append(cover, el('span', projectLabel(project), 'project-card-budget'),
+    card.append(cover, el('span', categoryText(project, language), 'project-card-budget'),
       el('strong', projectTitle(project)), el('span', locationText(project, language), 'muted'));
     card.onclick = () => { location.hash = 'project/' + project.id; };
     return card;
@@ -158,7 +160,8 @@ async function openProject(project) {
   const ticket = ++galleryTicket;
   opened = project;
   pictures = [];
-  $('#project-budget').textContent = projectLabel(project);
+  $('#project-budget').textContent = [categoryText(project, language),
+    project.sample && t('概念方案', 'Concept design')].filter(Boolean).join(' · ');
   $('#project-title').textContent = projectTitle(project);
   $('#project-location').textContent = locationText(project, language);
   $('#project-meta').textContent = [role(project, language), project.year].filter(Boolean).join(' · ');

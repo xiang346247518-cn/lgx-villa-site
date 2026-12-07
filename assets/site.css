@@ -95,8 +95,11 @@ button:disabled { cursor: default; }
 .section-title { display: flex; justify-content: space-between; align-items: baseline; gap: 10px 24px; flex-wrap: wrap; margin-bottom: 25px; }
 h2 { margin: 0; font-size: clamp(1.95rem, 3.35vw, 3.2rem); line-height: 1.2; letter-spacing: -.045em; font-weight: 550; }
 .section-title p { margin: 0; font-size: .9375rem; color: var(--muted); }
-.sample-notice { margin: -10px 0 16px; color: var(--muted); font-size: .9375rem; line-height: 1.5; }
-.budget-list { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
+.budget-list {
+  position: sticky; top: 0; z-index: 5;
+  display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px;
+  padding-block: 10px; margin-block: -10px; background: #f8f8f4;
+}
 .budget-button {
   display: flex; align-items: center; justify-content: space-between; gap: 10px;
   min-height: 50px; padding: 10px 13px; text-align: left; color: var(--green);
@@ -165,7 +168,12 @@ dialog::backdrop { background: #121712a8; }
   .nav nav a { min-height: 36px; }
   .brand span { padding-left: 8px; }
   .brand { gap: 8px; }
-  .budget-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .budget-list {
+    display: flex; overflow-x: auto; overscroll-behavior-x: contain;
+    scrollbar-width: thin; scrollbar-color: #a9b3a4 transparent; scroll-padding-inline: 4px;
+  }
+  .budget-button { flex: 0 0 auto; white-space: nowrap; }
+  .budget-button:focus-visible { outline-offset: -3px; }
   .project-list, .gallery { grid-template-columns: 1fr; }
   .members { grid-template-columns: 1fr; }
 }
