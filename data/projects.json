@@ -1,130 +1,6 @@
 {
   "projects": [
     {
-      "id": "f444f4b2-8eb5-4a67-925d-24b6e3795426",
-      "revision": "d0f33ed8-5513-43a7-9b55-81709ded3841",
-      "name": "白墙老屋修缮",
-      "englishName": "Whitewashed Cottage Repair",
-      "location": "",
-      "translations": {
-        "zh": {
-          "name": "白墙老屋修缮",
-          "location": "",
-          "description": "以白墙老屋和原有院门为基础，整理入口石径与庭院。"
-        },
-        "en": {
-          "location": "",
-          "description": "A refreshed stone path and courtyard connect the existing gate to a whitewashed cottage."
-        }
-      },
-      "categoryId": "under-10",
-      "majorCategory": "villa",
-      "category": "10万以下",
-      "role": "",
-      "year": null,
-      "keywords": [],
-      "image": "assets/images/f444f4b2-8eb5-4a67-925d-24b6e3795426/c0294e946ed28aa88fbe9d7b.webp",
-      "imageCount": 1,
-      "album": "assets/albums/f444f4b2-8eb5-4a67-925d-24b6e3795426.json",
-      "order": 0,
-      "featured": false,
-      "published": true,
-      "sample": true
-    },
-    {
-      "id": "54fc2e75-ed69-4777-89a8-601d2b97f414",
-      "revision": "984b657f-cfd0-4252-a799-6cbb10179597",
-      "name": "青砖檐下小屋",
-      "englishName": "Grey-Brick Porch Cottage",
-      "location": "",
-      "translations": {
-        "zh": {
-          "name": "青砖檐下小屋",
-          "location": "",
-          "description": "保留紧凑的青砖体量，以木柱屋檐和碎石路组织入户。"
-        },
-        "en": {
-          "location": "",
-          "description": "Timber posts shelter the entrance to a compact grey-brick cottage."
-        }
-      },
-      "categoryId": "under-10",
-      "majorCategory": "villa",
-      "category": "10万以下",
-      "role": "",
-      "year": null,
-      "keywords": [],
-      "image": "assets/images/54fc2e75-ed69-4777-89a8-601d2b97f414/17bfab919d0e7639c3f6f988.webp",
-      "imageCount": 1,
-      "album": "assets/albums/54fc2e75-ed69-4777-89a8-601d2b97f414.json",
-      "order": 1,
-      "featured": false,
-      "published": true,
-      "sample": true
-    },
-    {
-      "id": "20db16aa-8d0a-4290-90c6-adc28448166e",
-      "revision": "a9836499-6c05-4e43-b7bd-f086d7e65632",
-      "name": "茶坡夯土老宅",
-      "englishName": "Tea Slope Earthen House",
-      "location": "",
-      "translations": {
-        "zh": {
-          "name": "茶坡夯土老宅",
-          "location": "",
-          "description": "围绕原有木构与夯土墙更新门窗，保留屋前的茶坡。"
-        },
-        "en": {
-          "location": "",
-          "description": "The concept updates openings in an earthen and timber house facing a tea garden."
-        }
-      },
-      "categoryId": "under-10",
-      "majorCategory": "villa",
-      "category": "10万以下",
-      "role": "",
-      "year": null,
-      "keywords": [],
-      "image": "assets/images/20db16aa-8d0a-4290-90c6-adc28448166e/5ca3d55221d387f8a05097d8.webp",
-      "imageCount": 1,
-      "album": "assets/albums/20db16aa-8d0a-4290-90c6-adc28448166e.json",
-      "order": 2,
-      "featured": false,
-      "published": true,
-      "sample": true
-    },
-    {
-      "id": "aaafe3b3-e840-4ad8-bb09-18249a35a3ad",
-      "revision": "ac45b16c-d870-4b29-b24b-da5021702cb7",
-      "name": "红砖转角小院",
-      "englishName": "Red-Brick Corner Courtyard",
-      "location": "",
-      "translations": {
-        "zh": {
-          "name": "红砖转角小院",
-          "location": "",
-          "description": "折形砖墙围合小院，主要起居空间向院子打开。"
-        },
-        "en": {
-          "location": "",
-          "description": "An L-shaped brick house opens its living rooms onto a paved courtyard."
-        }
-      },
-      "categoryId": "10-20",
-      "majorCategory": "villa",
-      "category": "10至20万",
-      "role": "",
-      "year": null,
-      "keywords": [],
-      "image": "assets/images/aaafe3b3-e840-4ad8-bb09-18249a35a3ad/4868e05951070252e58ce8e1.webp",
-      "imageCount": 1,
-      "album": "assets/albums/aaafe3b3-e840-4ad8-bb09-18249a35a3ad.json",
-      "order": 3,
-      "featured": false,
-      "published": true,
-      "sample": true
-    },
-    {
       "id": "6f9a5810-1681-46d3-809f-fda12144e092",
       "revision": "9cb0e78c-8d24-4a0f-885e-2b203cc2e174",
       "name": "竹边白屋",
@@ -150,100 +26,7 @@
       "image": "assets/images/6f9a5810-1681-46d3-809f-fda12144e092/d000447e75408161c306955b.webp",
       "imageCount": 1,
       "album": "assets/albums/6f9a5810-1681-46d3-809f-fda12144e092.json",
-      "order": 4,
-      "featured": false,
-      "published": true,
-      "sample": true
-    },
-    {
-      "id": "39956b8c-144b-4f34-95a2-46e01ff4c281",
-      "revision": "abbad14a-0471-4a17-a02b-0e8a939b8c89",
-      "name": "坡地木屋",
-      "englishName": "Sloping Site Timber Cottage",
-      "location": "",
-      "translations": {
-        "zh": {
-          "name": "坡地木屋",
-          "location": "",
-          "description": "深色木板与石基座顺应坡地，山墙面向开阔景观。"
-        },
-        "en": {
-          "location": "",
-          "description": "Dark timber and a stone base follow the slope, with the gable facing the landscape."
-        }
-      },
-      "categoryId": "10-20",
-      "majorCategory": "villa",
-      "category": "10至20万",
-      "role": "",
-      "year": null,
-      "keywords": [],
-      "image": "assets/images/39956b8c-144b-4f34-95a2-46e01ff4c281/20a0326590df80a70729b749.webp",
-      "imageCount": 1,
-      "album": "assets/albums/39956b8c-144b-4f34-95a2-46e01ff4c281.json",
-      "order": 5,
-      "featured": false,
-      "published": true,
-      "sample": true
-    },
-    {
-      "id": "112ea25f-a1ed-4d48-91f0-1fcba588c0d7",
-      "revision": "527050b9-42ce-4bfe-8292-f4dae59b05b1",
-      "name": "竹里双坡宅",
-      "englishName": "Twin-Gable Bamboo House",
-      "location": "",
-      "translations": {
-        "zh": {
-          "name": "竹里双坡宅",
-          "location": "",
-          "description": "双坡屋顶之间设凹入的小院，兼顾入户和采光。"
-        },
-        "en": {
-          "location": "",
-          "description": "A recessed entrance court sits between two gabled volumes."
-        }
-      },
-      "categoryId": "20-50",
-      "majorCategory": "villa",
-      "category": "20至50万",
-      "role": "",
-      "year": null,
-      "keywords": [],
-      "image": "assets/images/112ea25f-a1ed-4d48-91f0-1fcba588c0d7/dce05bb8a02b13b309dae997.webp",
-      "imageCount": 1,
-      "album": "assets/albums/112ea25f-a1ed-4d48-91f0-1fcba588c0d7.json",
-      "order": 6,
-      "featured": false,
-      "published": true,
-      "sample": true
-    },
-    {
-      "id": "b4f1e32f-9534-4ceb-9a93-7decdce6e5e3",
-      "revision": "73eb8f64-290f-45e6-b33f-d9b86d5d6792",
-      "name": "砖门一进院",
-      "englishName": "Brick Gate House",
-      "location": "",
-      "translations": {
-        "zh": {
-          "name": "砖门一进院",
-          "location": "",
-          "description": "以砖门、院墙和铺地串联入口、院子与单层起居。"
-        },
-        "en": {
-          "location": "",
-          "description": "A brick gate and paved courtyard lead to single-storey living spaces."
-        }
-      },
-      "categoryId": "20-50",
-      "majorCategory": "villa",
-      "category": "20至50万",
-      "role": "",
-      "year": null,
-      "keywords": [],
-      "image": "assets/images/b4f1e32f-9534-4ceb-9a93-7decdce6e5e3/83f1d43ebdb53a1da490151b.webp",
-      "imageCount": 1,
-      "album": "assets/albums/b4f1e32f-9534-4ceb-9a93-7decdce6e5e3.json",
-      "order": 7,
+      "order": 0,
       "featured": false,
       "published": true,
       "sample": true
@@ -274,6 +57,223 @@
       "image": "assets/images/b692c8f8-de94-45f8-be79-9074174c8191/1300f9de2dc78d286114b455.webp",
       "imageCount": 1,
       "album": "assets/albums/b692c8f8-de94-45f8-be79-9074174c8191.json",
+      "order": 1,
+      "featured": false,
+      "published": true,
+      "sample": true
+    },
+    {
+      "id": "f444f4b2-8eb5-4a67-925d-24b6e3795426",
+      "revision": "d0f33ed8-5513-43a7-9b55-81709ded3841",
+      "name": "白墙老屋修缮",
+      "englishName": "Whitewashed Cottage Repair",
+      "location": "",
+      "translations": {
+        "zh": {
+          "name": "白墙老屋修缮",
+          "location": "",
+          "description": "以白墙老屋和原有院门为基础，整理入口石径与庭院。"
+        },
+        "en": {
+          "location": "",
+          "description": "A refreshed stone path and courtyard connect the existing gate to a whitewashed cottage."
+        }
+      },
+      "categoryId": "under-10",
+      "majorCategory": "villa",
+      "category": "10万以下",
+      "role": "",
+      "year": null,
+      "keywords": [],
+      "image": "assets/images/f444f4b2-8eb5-4a67-925d-24b6e3795426/c0294e946ed28aa88fbe9d7b.webp",
+      "imageCount": 1,
+      "album": "assets/albums/f444f4b2-8eb5-4a67-925d-24b6e3795426.json",
+      "order": 2,
+      "featured": false,
+      "published": true,
+      "sample": true
+    },
+    {
+      "id": "20db16aa-8d0a-4290-90c6-adc28448166e",
+      "revision": "a9836499-6c05-4e43-b7bd-f086d7e65632",
+      "name": "茶坡夯土老宅",
+      "englishName": "Tea Slope Earthen House",
+      "location": "",
+      "translations": {
+        "zh": {
+          "name": "茶坡夯土老宅",
+          "location": "",
+          "description": "围绕原有木构与夯土墙更新门窗，保留屋前的茶坡。"
+        },
+        "en": {
+          "location": "",
+          "description": "The concept updates openings in an earthen and timber house facing a tea garden."
+        }
+      },
+      "categoryId": "under-10",
+      "majorCategory": "villa",
+      "category": "10万以下",
+      "role": "",
+      "year": null,
+      "keywords": [],
+      "image": "assets/images/20db16aa-8d0a-4290-90c6-adc28448166e/5ca3d55221d387f8a05097d8.webp",
+      "imageCount": 1,
+      "album": "assets/albums/20db16aa-8d0a-4290-90c6-adc28448166e.json",
+      "order": 3,
+      "featured": false,
+      "published": true,
+      "sample": true
+    },
+    {
+      "id": "54fc2e75-ed69-4777-89a8-601d2b97f414",
+      "revision": "984b657f-cfd0-4252-a799-6cbb10179597",
+      "name": "青砖檐下小屋",
+      "englishName": "Grey-Brick Porch Cottage",
+      "location": "",
+      "translations": {
+        "zh": {
+          "name": "青砖檐下小屋",
+          "location": "",
+          "description": "保留紧凑的青砖体量，以木柱屋檐和碎石路组织入户。"
+        },
+        "en": {
+          "location": "",
+          "description": "Timber posts shelter the entrance to a compact grey-brick cottage."
+        }
+      },
+      "categoryId": "under-10",
+      "majorCategory": "villa",
+      "category": "10万以下",
+      "role": "",
+      "year": null,
+      "keywords": [],
+      "image": "assets/images/54fc2e75-ed69-4777-89a8-601d2b97f414/17bfab919d0e7639c3f6f988.webp",
+      "imageCount": 1,
+      "album": "assets/albums/54fc2e75-ed69-4777-89a8-601d2b97f414.json",
+      "order": 4,
+      "featured": false,
+      "published": true,
+      "sample": true
+    },
+    {
+      "id": "aaafe3b3-e840-4ad8-bb09-18249a35a3ad",
+      "revision": "ac45b16c-d870-4b29-b24b-da5021702cb7",
+      "name": "红砖转角小院",
+      "englishName": "Red-Brick Corner Courtyard",
+      "location": "",
+      "translations": {
+        "zh": {
+          "name": "红砖转角小院",
+          "location": "",
+          "description": "折形砖墙围合小院，主要起居空间向院子打开。"
+        },
+        "en": {
+          "location": "",
+          "description": "An L-shaped brick house opens its living rooms onto a paved courtyard."
+        }
+      },
+      "categoryId": "10-20",
+      "majorCategory": "villa",
+      "category": "10至20万",
+      "role": "",
+      "year": null,
+      "keywords": [],
+      "image": "assets/images/aaafe3b3-e840-4ad8-bb09-18249a35a3ad/4868e05951070252e58ce8e1.webp",
+      "imageCount": 1,
+      "album": "assets/albums/aaafe3b3-e840-4ad8-bb09-18249a35a3ad.json",
+      "order": 5,
+      "featured": false,
+      "published": true,
+      "sample": true
+    },
+    {
+      "id": "39956b8c-144b-4f34-95a2-46e01ff4c281",
+      "revision": "abbad14a-0471-4a17-a02b-0e8a939b8c89",
+      "name": "坡地木屋",
+      "englishName": "Sloping Site Timber Cottage",
+      "location": "",
+      "translations": {
+        "zh": {
+          "name": "坡地木屋",
+          "location": "",
+          "description": "深色木板与石基座顺应坡地，山墙面向开阔景观。"
+        },
+        "en": {
+          "location": "",
+          "description": "Dark timber and a stone base follow the slope, with the gable facing the landscape."
+        }
+      },
+      "categoryId": "10-20",
+      "majorCategory": "villa",
+      "category": "10至20万",
+      "role": "",
+      "year": null,
+      "keywords": [],
+      "image": "assets/images/39956b8c-144b-4f34-95a2-46e01ff4c281/20a0326590df80a70729b749.webp",
+      "imageCount": 1,
+      "album": "assets/albums/39956b8c-144b-4f34-95a2-46e01ff4c281.json",
+      "order": 6,
+      "featured": false,
+      "published": true,
+      "sample": true
+    },
+    {
+      "id": "112ea25f-a1ed-4d48-91f0-1fcba588c0d7",
+      "revision": "527050b9-42ce-4bfe-8292-f4dae59b05b1",
+      "name": "竹里双坡宅",
+      "englishName": "Twin-Gable Bamboo House",
+      "location": "",
+      "translations": {
+        "zh": {
+          "name": "竹里双坡宅",
+          "location": "",
+          "description": "双坡屋顶之间设凹入的小院，兼顾入户和采光。"
+        },
+        "en": {
+          "location": "",
+          "description": "A recessed entrance court sits between two gabled volumes."
+        }
+      },
+      "categoryId": "20-50",
+      "majorCategory": "villa",
+      "category": "20至50万",
+      "role": "",
+      "year": null,
+      "keywords": [],
+      "image": "assets/images/112ea25f-a1ed-4d48-91f0-1fcba588c0d7/dce05bb8a02b13b309dae997.webp",
+      "imageCount": 1,
+      "album": "assets/albums/112ea25f-a1ed-4d48-91f0-1fcba588c0d7.json",
+      "order": 7,
+      "featured": false,
+      "published": true,
+      "sample": true
+    },
+    {
+      "id": "b4f1e32f-9534-4ceb-9a93-7decdce6e5e3",
+      "revision": "73eb8f64-290f-45e6-b33f-d9b86d5d6792",
+      "name": "砖门一进院",
+      "englishName": "Brick Gate House",
+      "location": "",
+      "translations": {
+        "zh": {
+          "name": "砖门一进院",
+          "location": "",
+          "description": "以砖门、院墙和铺地串联入口、院子与单层起居。"
+        },
+        "en": {
+          "location": "",
+          "description": "A brick gate and paved courtyard lead to single-storey living spaces."
+        }
+      },
+      "categoryId": "20-50",
+      "majorCategory": "villa",
+      "category": "20至50万",
+      "role": "",
+      "year": null,
+      "keywords": [],
+      "image": "assets/images/b4f1e32f-9534-4ceb-9a93-7decdce6e5e3/83f1d43ebdb53a1da490151b.webp",
+      "imageCount": 1,
+      "album": "assets/albums/b4f1e32f-9534-4ceb-9a93-7decdce6e5e3.json",
       "order": 8,
       "featured": false,
       "published": true,
@@ -558,5 +558,7 @@
       "published": true,
       "sample": true
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07T12:43:27Z",
+  "orderRevision": "1796647385384954200"
 }
