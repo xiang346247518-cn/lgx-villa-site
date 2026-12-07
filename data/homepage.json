@@ -14,8 +14,8 @@
         "en": "Lv Guoxiang"
       },
       "role": {
-        "zh": "建筑师 · BIM 顾问",
-        "en": "Architect · BIM consultant"
+        "zh": "主创建筑师 / BIM顾问",
+        "en": "Lead Architect / BIM Consultant"
       },
       "bio": {
         "zh": "17年建筑设计工作经验，曾在CCDI等一线设计公司，任设计总监和项目经理，长期从事大型公共建筑与住宅设计及 BIM 正向设计。",
@@ -33,8 +33,8 @@
         "en": "Suo Yan"
       },
       "role": {
-        "zh": "一级注册建筑师",
-        "en": "Class I Registered Architect (China)"
+        "zh": "主创建筑师 / 一级注册建筑师",
+        "en": "Lead Architect / Class I Registered Architect (China)"
       },
       "bio": {
         "zh": "17年建筑设计工作经验，曾在UA国际等一线设计公司，任资深设计主创，长期从事大型公共建筑与住宅设计。",
@@ -47,5 +47,5 @@
       "url": ""
     }
   ],
-  "revision": "1796263184013290800"
+  "revision": "1796648323352049900"
 }
