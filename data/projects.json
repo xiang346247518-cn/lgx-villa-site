@@ -2,7 +2,7 @@
   "projects": [
     {
       "id": "6f9a5810-1681-46d3-809f-fda12144e092",
-      "revision": "9cb0e78c-8d24-4a0f-885e-2b203cc2e174",
+      "revision": "1796648105408520900",
       "name": "竹边白屋",
       "englishName": "Bamboo Edge Cottage",
       "location": "",
@@ -559,6 +559,6 @@
       "sample": true
     }
   ],
-  "updatedAt": "2026-12-07T12:43:27Z",
+  "updatedAt": "2026-12-07T12:55:10Z",
   "orderRevision": "1796647385384954200"
 }
