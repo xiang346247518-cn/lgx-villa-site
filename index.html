@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#242922">
+  <meta name="description" content="吕国祥团队私宅与别墅设计作品集。按造价区间浏览项目。">
+  <title>LGX 私宅别墅设计</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="module" src="assets/site.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#work" data-zh="跳转至作品" data-en="Skip to projects">跳转至作品</a>
+  <div class="preview" id="preview" hidden>
+    <span data-zh="本地项目预览" data-en="Local project preview">本地项目预览</span>
+    <a href="/admin/" data-zh="返回资料管理" data-en="Back to studio">返回资料管理</a>
+  </div>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <img src="assets/villa-cover.webp" width="1672" height="941" alt="" fetchpriority="high">
+      <header class="nav">
+        <a class="brand" href="#top" aria-label="LGX">
+          <strong>LGX</strong><span data-zh="私宅别墅设计" data-en="Private Residences">私宅别墅设计</span>
+        </a>
+        <nav aria-label="主要导航 / Main navigation">
+          <a href="#work" data-zh="设计作品" data-en="Projects">设计作品</a>
+          <a href="#about" data-zh="团队介绍" data-en="Team">团队介绍</a>
+        </nav>
+        <div class="language" aria-label="语言 / Language">
+          <button type="button" data-lang="zh" aria-label="中文" aria-pressed="true">中</button>
+          <button type="button" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+      </header>
+      <div class="hero-content wrap">
+        <p class="overline" data-zh="吕国祥团队" data-en="Lv Guoxiang Team">吕国祥团队</p>
+        <h1 id="hero-title" data-zh="私宅别墅设计" data-en="Private Residences">私宅别墅设计</h1>
+        <a class="hero-link" href="#work" data-zh="按造价浏览作品" data-en="Browse projects by budget">按造价浏览作品</a>
+      </div>
+      <p class="image-note" data-zh="住宅概念示意 · AI 生成" data-en="AI-generated residence concept">住宅概念示意 · AI 生成</p>
+    </section>
+    <section class="work wrap" id="work" aria-labelledby="work-title">
+      <div class="section-title">
+        <h2 id="work-title" data-zh="按造价看作品" data-en="Projects by budget">按造价看作品</h2>
+        <p data-zh="人民币造价区间" data-en="Construction budget · CNY">人民币造价区间</p>
+      </div>
+      <p class="sample-notice" id="sample-notice" data-zh="标注「测试项目」的作品为 AI 概念示例，造价档位用于测试。" data-en="Projects labeled “Test project” are AI-generated concepts. Budget bands are for testing." hidden>标注「测试项目」的作品为 AI 概念示例，造价档位用于测试。</p>
+      <div id="budget-list" class="budget-list" role="group" aria-label="造价分类 / Construction budgets"></div>
+      <div id="results" class="results">
+        <p id="results-status" role="status" aria-live="polite" data-zh="正在读取项目…" data-en="Loading projects…">正在读取项目…</p>
+        <div id="project-list" class="project-list"></div>
+      </div>
+    </section>
+    <section class="about" id="about" aria-labelledby="team-title">
+      <div class="wrap">
+        <h2 id="team-title" data-zh="团队介绍" data-en="Our team">团队介绍</h2>
+        <div class="members" id="team-members"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <a class="brand" href="#top"><strong>LGX</strong><span data-zh="私宅别墅设计" data-en="Private Residences">私宅别墅设计</span></a>
+    <a href="/admin/" id="studio-link" data-zh="本地资料管理" data-en="Local studio" hidden>本地资料管理</a>
+  </footer>
+  <dialog id="project-detail" aria-labelledby="project-title">
+    <header class="dialog-bar">
+      <span id="project-budget"></span>
+      <form method="dialog"><button type="submit" data-zh="关闭" data-en="Close">关闭</button></form>
+    </header>
+    <div class="dialog-content">
+      <h2 id="project-title"></h2>
+      <p class="muted" id="project-location"></p>
+      <p class="project-description" id="project-description"></p>
+      <div class="gallery" id="project-gallery"></div>
+    </div>
+  </dialog>
+  <dialog id="image-viewer" aria-label="图片查看器 / Image viewer">
+    <header class="dialog-bar">
+      <span id="viewer-count"></span>
+      <form method="dialog"><button type="submit" data-zh="关闭图片" data-en="Close image">关闭图片</button></form>
+    </header>
+    <img id="viewer-image" alt="">
+    <div class="viewer-controls">
+      <button type="button" id="prev-image" data-zh="上一张" data-en="Previous">上一张</button>
+      <p id="viewer-caption"></p>
+      <button type="button" id="next-image" data-zh="下一张" data-en="Next">下一张</button>
+    </div>
+  </dialog>
+</body>
+</html>

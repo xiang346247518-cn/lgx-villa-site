@@ -1,0 +1,51 @@
+{
+  "name": {
+    "zh": "吕国祥团队作品",
+    "en": "Lv Guoxiang Team Portfolio"
+  },
+  "heading": {
+    "zh": "团队介绍",
+    "en": "Our team"
+  },
+  "members": [
+    {
+      "name": {
+        "zh": "吕国祥",
+        "en": "Lv Guoxiang"
+      },
+      "role": {
+        "zh": "建筑师 · BIM 顾问",
+        "en": "Architect · BIM consultant"
+      },
+      "bio": {
+        "zh": "17年建筑设计工作经验，曾在CCDI等一线设计公司，任设计总监和项目经理，长期从事大型公共建筑与住宅设计及 BIM 正向设计。",
+        "en": "He holds a bachelor’s degree in architecture from North China University of Water Resources and Electric Power. A former design director and project manager, he has extensive experience in large public and residential buildings and BIM-led design."
+      },
+      "link": {
+        "zh": "在 LinkedIn 联系吕国祥",
+        "en": "Contact Lv Guoxiang on LinkedIn"
+      },
+      "url": "https://www.linkedin.com/in/lvguoxiang/"
+    },
+    {
+      "name": {
+        "zh": "索彦",
+        "en": "Suo Yan"
+      },
+      "role": {
+        "zh": "一级注册建筑师",
+        "en": "Class I Registered Architect (China)"
+      },
+      "bio": {
+        "zh": "17年建筑设计工作经验，曾在UA国际等一线设计公司，任资深设计主创，长期从事大型公共建筑与住宅设计。",
+        "en": ""
+      },
+      "link": {
+        "zh": "",
+        "en": ""
+      },
+      "url": ""
+    }
+  ],
+  "revision": "1796263184013290800"
+}

@@ -1,0 +1,310 @@
+{
+  "projects": [
+    {
+      "id": "f444f4b2-8eb5-4a67-925d-24b6e3795426",
+      "title": "白墙老屋修缮",
+      "titleEn": "Whitewashed Cottage Repair",
+      "budget": "under-10",
+      "location": "",
+      "locationEn": "",
+      "description": "以白墙老屋和原有院门为基础，整理入口石径与庭院。",
+      "descriptionEn": "A refreshed stone path and courtyard connect the existing gate to a whitewashed cottage.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "c0294e946ed28aa88fbe9d7b27d7d766de84c4702d6563a90543f479d10b39b0.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "54fc2e75-ed69-4777-89a8-601d2b97f414",
+      "title": "青砖檐下小屋",
+      "titleEn": "Grey-Brick Porch Cottage",
+      "budget": "under-10",
+      "location": "",
+      "locationEn": "",
+      "description": "保留紧凑的青砖体量，以木柱屋檐和碎石路组织入户。",
+      "descriptionEn": "Timber posts shelter the entrance to a compact grey-brick cottage.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "17bfab919d0e7639c3f6f988dce03a28a65da3057a0bcf98457d1a474fd9cf73.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "20db16aa-8d0a-4290-90c6-adc28448166e",
+      "title": "茶坡夯土老宅",
+      "titleEn": "Tea Slope Earthen House",
+      "budget": "under-10",
+      "location": "",
+      "locationEn": "",
+      "description": "围绕原有木构与夯土墙更新门窗，保留屋前的茶坡。",
+      "descriptionEn": "The concept updates openings in an earthen and timber house facing a tea garden.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "5ca3d55221d387f8a05097d8716ede8ea9c0a178aafce215aa44c614b00116de.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "aaafe3b3-e840-4ad8-bb09-18249a35a3ad",
+      "title": "红砖转角小院",
+      "titleEn": "Red-Brick Corner Courtyard",
+      "budget": "10-20",
+      "location": "",
+      "locationEn": "",
+      "description": "折形砖墙围合小院，主要起居空间向院子打开。",
+      "descriptionEn": "An L-shaped brick house opens its living rooms onto a paved courtyard.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "4868e05951070252e58ce8e14e7a780ea150a96cb750bdd7af1a62490853276d.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "6f9a5810-1681-46d3-809f-fda12144e092",
+      "title": "竹边白屋",
+      "titleEn": "Bamboo Edge Cottage",
+      "budget": "10-20",
+      "location": "",
+      "locationEn": "",
+      "description": "单层白墙住宅向草地展开，连续檐廊连接室内外。",
+      "descriptionEn": "A continuous veranda connects a single-storey home to the lawn.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "d000447e75408161c306955b4861ea17d30d323a4b3a6fc87f31eb87be3e0a83.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "39956b8c-144b-4f34-95a2-46e01ff4c281",
+      "title": "坡地木屋",
+      "titleEn": "Sloping Site Timber Cottage",
+      "budget": "10-20",
+      "location": "",
+      "locationEn": "",
+      "description": "深色木板与石基座顺应坡地，山墙面向开阔景观。",
+      "descriptionEn": "Dark timber and a stone base follow the slope, with the gable facing the landscape.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "20a0326590df80a70729b749144f9fae6689d6b2354ba9b14176f6c8eb914f60.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "112ea25f-a1ed-4d48-91f0-1fcba588c0d7",
+      "title": "竹里双坡宅",
+      "titleEn": "Twin-Gable Bamboo House",
+      "budget": "20-50",
+      "location": "",
+      "locationEn": "",
+      "description": "双坡屋顶之间设凹入的小院，兼顾入户和采光。",
+      "descriptionEn": "A recessed entrance court sits between two gabled volumes.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "dce05bb8a02b13b309dae997496c84574fddcea975744cbcd60bb9312fdb2f88.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "b4f1e32f-9534-4ceb-9a93-7decdce6e5e3",
+      "title": "砖门一进院",
+      "titleEn": "Brick Gate House",
+      "budget": "20-50",
+      "location": "",
+      "locationEn": "",
+      "description": "以砖门、院墙和铺地串联入口、院子与单层起居。",
+      "descriptionEn": "A brick gate and paved courtyard lead to single-storey living spaces.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "83f1d43ebdb53a1da490151bdab6d36700460dc362181a01c80059b49784cf98.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "b692c8f8-de94-45f8-be79-9074174c8191",
+      "title": "山脚白山墙",
+      "titleEn": "Foothill Gable House",
+      "budget": "20-50",
+      "location": "",
+      "locationEn": "",
+      "description": "两层白色坡屋顶住宅以木阳台面向远山。",
+      "descriptionEn": "A timber balcony on a compact two-storey gabled house faces the hills.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "1300f9de2dc78d286114b455ceaf52c2a6ecb8c1f75a7f2bbc976f190058efc3.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "b7449b68-1557-4e42-b2d1-5a8fa9684a58",
+      "title": "雨庭叠石宅",
+      "titleEn": "Rain Court Stone House",
+      "budget": "50-100",
+      "location": "",
+      "locationEn": "",
+      "description": "用深灰石墙与转角落地窗组织两层起居空间。",
+      "descriptionEn": "Dark stone walls and corner glazing define the two-storey living spaces.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "9d77fe9d5b745cfbd76b70808d3dae9ed835e203a2fa8ec7e28821e3b21c4d6b.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "e1a08738-81bc-4a59-82c8-4c845603067f",
+      "title": "田边红砖宅",
+      "titleEn": "Fieldside Brick House",
+      "budget": "50-100",
+      "location": "",
+      "locationEn": "",
+      "description": "横向体量顺着田边展开，用低檐衔接地面与田野。",
+      "descriptionEn": "A broad brick elevation and low eaves open the house to the fields.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "e3906a40c4b9ee490fc45c37cb852facd33431a5f8c67fd3816e400fe6d44d95.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "57701a48-f172-40de-bb6d-c0d747904230",
+      "title": "一树廊院",
+      "titleEn": "Tree Court Residence",
+      "budget": "50-100",
+      "location": "",
+      "locationEn": "",
+      "description": "围绕庭院保留一棵树，通过木檐廊串联起居空间。",
+      "descriptionEn": "A timber veranda links living spaces around a planted courtyard.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "8905d449e2aca18e1837abbf095437e25ecc453b685a5885ba86d8da0a5c2f9e.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "acc97bbe-037a-41c5-b4d2-245c9da12c24",
+      "title": "橘园坡宅",
+      "titleEn": "Orchard Terrace House",
+      "budget": "100-500",
+      "location": "",
+      "locationEn": "",
+      "description": "石材住宅沿果园坡地布置，露台面向树梢和山景。",
+      "descriptionEn": "Long terraces in a stone residence overlook the orchard slope.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "b2cc4f00be21adfce8697f7d476fb51a4e232e0f3c2fa6b5c894a86b3a1eee25.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "95d31867-0324-48e7-abd1-42663d5d6d35",
+      "title": "木格栅庭院宅",
+      "titleEn": "Timber Screen Court House",
+      "budget": "100-500",
+      "location": "",
+      "locationEn": "",
+      "description": "上层木格栅与入口院墙相呼应，庭院延伸到室内视线。",
+      "descriptionEn": "Timber screens and entry walls frame views into a two-storey courtyard house.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "575f139e8b0bdd1e7073cf37d202851906b26d9fa610d75f4578c49510efe759.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "419b3fa3-22c0-4d8c-a42c-4c87f4db9dc0",
+      "title": "林缘叠台别墅",
+      "titleEn": "Forest Edge Terrace Villa",
+      "budget": "100-500",
+      "location": "",
+      "locationEn": "",
+      "description": "两层石材体量沿台阶退让，在林缘形成不同标高的露台。",
+      "descriptionEn": "Stepped stone volumes create terraces at several levels along the forest edge.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "68b6d73ec33d19c0704c19035fad09b5fc97bf68d5b2ff4dbb89ec354407e356.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "aff22d33-919e-40b4-95c5-5c194456fa45",
+      "title": "湖岸低檐别墅",
+      "titleEn": "Lakeside Eaves Villa",
+      "budget": "500-plus",
+      "location": "",
+      "locationEn": "",
+      "description": "沿湖岸展开低矮屋檐，用石材与木格栅形成连续立面。",
+      "descriptionEn": "Low eaves, stone and timber screens create a continuous lakeside frontage.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "221c3e6082f2cbcd0478ba653834060337776bc7921e6a8566a051262f98456e.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "66303720-bb31-4102-8abd-211d93363d03",
+      "title": "双翼山居",
+      "titleEn": "Twin Wing Hillside Residence",
+      "budget": "500-plus",
+      "location": "",
+      "locationEn": "",
+      "description": "两个横向体量沿坡错开，以大挑檐覆盖面向山景的露台。",
+      "descriptionEn": "Two wings stagger along the slope, with overhanging roofs sheltering hillside terraces.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "8e1cbedf6b4ab3515ae6671fb303d08bc076b93e846e6c8061473603c6af8cae.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "d96a601e-e8cb-43ec-99a8-8b9435167a6d",
+      "title": "合院松庭",
+      "titleEn": "Pine Court Residence",
+      "budget": "500-plus",
+      "location": "",
+      "locationEn": "",
+      "description": "多个坡屋面围合树庭，以连廊串联不同院落。",
+      "descriptionEn": "Pitched roofs and sheltered paths connect a series of courts around a planted garden.",
+      "sample": true,
+      "gallery": [
+        {
+          "id": "3a260f94d36a850e824caa82c401758e00b218b0aa438323be4d9e3041c4d59e.webp",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}
