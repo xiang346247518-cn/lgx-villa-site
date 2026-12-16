@@ -64,7 +64,7 @@
     },
     {
       "id": "f444f4b2-8eb5-4a67-925d-24b6e3795426",
-      "revision": "d0f33ed8-5513-43a7-9b55-81709ded3841",
+      "revision": "1797389212323700200",
       "name": "白墙老屋修缮",
       "englishName": "Whitewashed Cottage Repair",
       "location": "",
@@ -85,8 +85,8 @@
       "role": "",
       "year": null,
       "keywords": [],
-      "image": "assets/images/f444f4b2-8eb5-4a67-925d-24b6e3795426/c0294e946ed28aa88fbe9d7b.webp",
-      "imageCount": 1,
+      "image": "assets/images/f444f4b2-8eb5-4a67-925d-24b6e3795426/46e9c8fc3628f6d2c9b174e0.webp",
+      "imageCount": 8,
       "album": "assets/albums/f444f4b2-8eb5-4a67-925d-24b6e3795426.json",
       "order": 2,
       "featured": false,
@@ -559,6 +559,6 @@
       "sample": true
     }
   ],
-  "updatedAt": "2026-12-07T12:55:10Z",
+  "updatedAt": "2026-12-16T02:46:55Z",
   "orderRevision": "1796647385384954200"
 }
