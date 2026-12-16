@@ -9,40 +9,16 @@
   ],
   "categories": [
     {
-      "id": "under-10",
+      "id": "under-300",
       "parentId": "villa",
-      "name": "10万以下",
-      "englishName": "Under 100k"
+      "name": "300㎡以下",
+      "englishName": "Under 300 m²"
     },
     {
-      "id": "10-20",
+      "id": "300-plus",
       "parentId": "villa",
-      "name": "10至20万",
-      "englishName": "100–200k"
-    },
-    {
-      "id": "20-50",
-      "parentId": "villa",
-      "name": "20至50万",
-      "englishName": "200–500k"
-    },
-    {
-      "id": "50-100",
-      "parentId": "villa",
-      "name": "50至100万",
-      "englishName": "500k–1m"
-    },
-    {
-      "id": "100-500",
-      "parentId": "villa",
-      "name": "100至500万",
-      "englishName": "1–5m"
-    },
-    {
-      "id": "500-plus",
-      "parentId": "villa",
-      "name": "500万以上",
-      "englishName": "5m and above"
+      "name": "300㎡以上",
+      "englishName": "300 m² and above"
     }
   ]
 }

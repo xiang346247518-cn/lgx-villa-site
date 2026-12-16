@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#242922">
-  <meta name="description" content="吕国祥团队私宅与别墅设计作品集。按造价区间浏览项目。">
+  <meta name="description" content="吕国祥团队私宅与别墅设计作品集。按建筑面积浏览项目。">
   <title>LGX 私宅别墅设计</title>
-  <link rel="stylesheet" href="assets/site.css?v=budget-sticky">
-  <script type="module" src="assets/villa.mjs?v=budget-sticky"></script>
+  <link rel="stylesheet" href="assets/site.css?v=detail-20261216">
+  <script type="module" src="assets/villa.mjs?v=detail-20261216"></script>
 </head>
 <body>
   <a class="skip" href="#work" data-zh="跳转至作品" data-en="Skip to projects">跳转至作品</a>
@@ -34,17 +34,17 @@
       <div class="hero-content wrap">
         <p class="overline" data-zh="吕国祥团队" data-en="Lv Guoxiang Team">吕国祥团队</p>
         <h1 id="hero-title" data-site-name>私宅别墅设计</h1>
-        <a class="hero-link" href="#work" data-zh="按造价浏览作品" data-en="Browse projects by budget">按造价浏览作品</a>
+        <a class="hero-link" href="#work" data-zh="按面积浏览作品" data-en="Browse projects by floor area">按面积浏览作品</a>
       </div>
-      <a class="image-note" id="hero-project" hidden></a>
+      <a id="hero-project" hidden><span class="image-note"></span></a>
     </section>
     <section class="work wrap" id="work" aria-labelledby="work-title">
       <div class="section-title">
-        <h2 id="work-title" data-zh="按造价看作品" data-en="Projects by budget">按造价看作品</h2>
-        <p data-zh="人民币造价区间" data-en="Construction budget · CNY">人民币造价区间</p>
+        <h2 id="work-title" data-zh="按面积看作品" data-en="Projects by floor area">按面积看作品</h2>
+        <p data-zh="建筑面积（㎡）" data-en="Floor area (m²)">建筑面积（㎡）</p>
       </div>
-      <div id="budget-start" aria-hidden="true"></div>
-      <div id="budget-list" class="budget-list" role="group" aria-label="造价分类 / Construction budgets"></div>
+      <div id="area-start" aria-hidden="true"></div>
+      <div id="area-list" class="area-list" role="group" aria-label="建筑面积分类 / Floor area"></div>
       <div id="results" class="results">
         <p id="results-status" role="status" aria-live="polite" data-zh="正在读取项目…" data-en="Loading projects…">正在读取项目…</p>
         <div id="project-list" class="project-list"></div>
@@ -62,29 +62,51 @@
     <a href="admin/" id="studio-link" data-zh="本地资料管理" data-en="Local studio" hidden>本地资料管理</a>
   </footer>
   <dialog id="project-detail" aria-labelledby="project-title">
-    <header class="dialog-bar">
-      <span id="project-budget"></span>
-      <form method="dialog"><button type="submit" data-zh="关闭" data-en="Close">关闭</button></form>
+    <header class="detail-bar glass">
+      <button type="button" id="back-project" class="quiet">← 返回作品</button>
+      <span class="eyebrow">LGX / PROJECT</span>
+      <button type="button" id="share-project" class="quiet" data-zh="复制链接 ↗" data-en="Copy link ↗">复制链接 ↗</button>
     </header>
-    <div class="dialog-content">
-      <h2 id="project-title"></h2>
-      <p class="muted" id="project-location"></p>
-      <p class="muted" id="project-meta"></p>
-      <p class="project-description" id="project-description"></p>
-      <p class="muted" id="gallery-status" role="status"></p>
+    <article class="detail">
+      <div class="detail-top">
+        <p class="eyebrow" id="project-area"></p>
+        <h2 id="project-title"></h2>
+        <p class="detail-subtitle" id="project-subtitle"></p>
+      </div>
+      <button type="button" class="detail-cover" id="detail-cover" aria-label="放大封面 / Enlarge cover"></button>
+      <div class="detail-info">
+        <dl id="project-meta"></dl>
+        <div id="project-overview">
+          <h3 data-zh="项目概述" data-en="Overview">项目概述</h3>
+          <p id="project-description"></p>
+          <small class="muted" id="date-note" data-zh="项目日期及进度按原始资料编制时记录。" data-en="Dates and status reflect the source at the time of writing.">项目日期及进度按原始资料编制时记录。</small>
+          <details id="project-source" hidden>
+            <summary data-zh="查看原始资料文字" data-en="Original source text">查看原始资料文字</summary>
+            <p id="source-text"></p>
+          </details>
+        </div>
+      </div>
+      <div class="album-title">
+        <h3 data-zh="项目影像" data-en="Project gallery">项目影像</h3>
+        <span id="album-count"></span>
+      </div>
+      <p id="gallery-status" role="status"></p>
       <div class="gallery" id="project-gallery"></div>
-    </div>
+      <button type="button" id="retry-album" hidden data-zh="重新加载相册" data-en="Reload gallery">重新加载相册</button>
+      <a id="next-project" class="next-project" hidden></a>
+    </article>
   </dialog>
   <dialog id="image-viewer" aria-label="图片查看器 / Image viewer">
-    <header class="dialog-bar">
-      <span id="viewer-count"></span>
-      <form method="dialog"><button type="submit" data-zh="关闭图片" data-en="Close image">关闭图片</button></form>
+    <header class="viewer-bar">
+      <span id="viewer-caption"></span>
+      <button type="button" class="quiet" id="zoom-image">放大细节</button>
+      <button class="round" type="button" id="close-viewer" aria-label="关闭大图 / Close image">×</button>
     </header>
-    <img id="viewer-image" alt="">
-    <div class="viewer-controls">
-      <button type="button" id="prev-image" data-zh="上一张" data-en="Previous">上一张</button>
-      <p id="viewer-caption"></p>
-      <button type="button" id="next-image" data-zh="下一张" data-en="Next">下一张</button>
+    <div id="viewer-stage"><img id="viewer-image" alt=""></div>
+    <div class="viewer-controls glass">
+      <button type="button" class="round" id="prev-image" aria-label="上一张 / Previous image">←</button>
+      <span id="viewer-count" aria-live="polite"></span>
+      <button type="button" class="round" id="next-image" aria-label="下一张 / Next image">→</button>
     </div>
   </dialog>
 </body>
