@@ -1,8 +1,38 @@
 {
   "projects": [
     {
+      "id": "f444f4b2-8eb5-4a67-925d-24b6e3795426",
+      "name": "白墙老屋修缮",
+      "englishName": "Whitewashed Cottage Repair",
+      "location": "",
+      "translations": {
+        "zh": {
+          "name": "白墙老屋修缮",
+          "location": "",
+          "description": "以白墙老屋和原有院门为基础，整理入口石径与庭院。"
+        },
+        "en": {
+          "location": "",
+          "description": "A refreshed stone path and courtyard connect the existing gate to a whitewashed cottage."
+        }
+      },
+      "categoryId": "",
+      "majorCategory": "villa",
+      "category": "",
+      "role": "",
+      "year": null,
+      "keywords": [],
+      "image": "assets/images/f444f4b2-8eb5-4a67-925d-24b6e3795426/c0294e946ed28aa88fbe9d7b.webp",
+      "imageCount": 8,
+      "album": "assets/albums/f444f4b2-8eb5-4a67-925d-24b6e3795426.json",
+      "order": 0,
+      "featured": false,
+      "published": true,
+      "sample": true,
+      "revision": "1797484237178101900"
+    },
+    {
       "id": "6f9a5810-1681-46d3-809f-fda12144e092",
-      "revision": "1796648105408520900",
       "name": "竹边白屋",
       "englishName": "Bamboo Edge Cottage",
       "location": "",
@@ -26,14 +56,14 @@
       "image": "assets/images/6f9a5810-1681-46d3-809f-fda12144e092/d000447e75408161c306955b.webp",
       "imageCount": 1,
       "album": "assets/albums/6f9a5810-1681-46d3-809f-fda12144e092.json",
-      "order": 0,
+      "order": 1,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "b692c8f8-de94-45f8-be79-9074174c8191",
-      "revision": "95f9faef-43c9-4264-adbb-93f503be4c52",
       "name": "山脚白山墙",
       "englishName": "Foothill Gable House",
       "location": "",
@@ -57,45 +87,14 @@
       "image": "assets/images/b692c8f8-de94-45f8-be79-9074174c8191/1300f9de2dc78d286114b455.webp",
       "imageCount": 1,
       "album": "assets/albums/b692c8f8-de94-45f8-be79-9074174c8191.json",
-      "order": 1,
-      "featured": false,
-      "published": true,
-      "sample": true
-    },
-    {
-      "id": "f444f4b2-8eb5-4a67-925d-24b6e3795426",
-      "revision": "1797389212323700200",
-      "name": "白墙老屋修缮",
-      "englishName": "Whitewashed Cottage Repair",
-      "location": "",
-      "translations": {
-        "zh": {
-          "name": "白墙老屋修缮",
-          "location": "",
-          "description": "以白墙老屋和原有院门为基础，整理入口石径与庭院。"
-        },
-        "en": {
-          "location": "",
-          "description": "A refreshed stone path and courtyard connect the existing gate to a whitewashed cottage."
-        }
-      },
-      "categoryId": "",
-      "majorCategory": "villa",
-      "category": "",
-      "role": "",
-      "year": null,
-      "keywords": [],
-      "image": "assets/images/f444f4b2-8eb5-4a67-925d-24b6e3795426/46e9c8fc3628f6d2c9b174e0.webp",
-      "imageCount": 8,
-      "album": "assets/albums/f444f4b2-8eb5-4a67-925d-24b6e3795426.json",
       "order": 2,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "20db16aa-8d0a-4290-90c6-adc28448166e",
-      "revision": "a9836499-6c05-4e43-b7bd-f086d7e65632",
       "name": "茶坡夯土老宅",
       "englishName": "Tea Slope Earthen House",
       "location": "",
@@ -122,11 +121,11 @@
       "order": 3,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "54fc2e75-ed69-4777-89a8-601d2b97f414",
-      "revision": "984b657f-cfd0-4252-a799-6cbb10179597",
       "name": "青砖檐下小屋",
       "englishName": "Grey-Brick Porch Cottage",
       "location": "",
@@ -153,11 +152,11 @@
       "order": 4,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "aaafe3b3-e840-4ad8-bb09-18249a35a3ad",
-      "revision": "ac45b16c-d870-4b29-b24b-da5021702cb7",
       "name": "红砖转角小院",
       "englishName": "Red-Brick Corner Courtyard",
       "location": "",
@@ -184,11 +183,11 @@
       "order": 5,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "39956b8c-144b-4f34-95a2-46e01ff4c281",
-      "revision": "abbad14a-0471-4a17-a02b-0e8a939b8c89",
       "name": "坡地木屋",
       "englishName": "Sloping Site Timber Cottage",
       "location": "",
@@ -215,11 +214,11 @@
       "order": 6,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "112ea25f-a1ed-4d48-91f0-1fcba588c0d7",
-      "revision": "527050b9-42ce-4bfe-8292-f4dae59b05b1",
       "name": "竹里双坡宅",
       "englishName": "Twin-Gable Bamboo House",
       "location": "",
@@ -246,11 +245,11 @@
       "order": 7,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "b4f1e32f-9534-4ceb-9a93-7decdce6e5e3",
-      "revision": "73eb8f64-290f-45e6-b33f-d9b86d5d6792",
       "name": "砖门一进院",
       "englishName": "Brick Gate House",
       "location": "",
@@ -277,11 +276,11 @@
       "order": 8,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "b7449b68-1557-4e42-b2d1-5a8fa9684a58",
-      "revision": "e0376ef7-9fbc-409f-93f4-b01662f21025",
       "name": "雨庭叠石宅",
       "englishName": "Rain Court Stone House",
       "location": "",
@@ -308,11 +307,11 @@
       "order": 9,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "e1a08738-81bc-4a59-82c8-4c845603067f",
-      "revision": "b532844c-c0c0-4c40-8b8f-c674d4a0826e",
       "name": "田边红砖宅",
       "englishName": "Fieldside Brick House",
       "location": "",
@@ -339,11 +338,11 @@
       "order": 10,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "57701a48-f172-40de-bb6d-c0d747904230",
-      "revision": "80c3afe2-4db2-43ff-9242-1c1e60e04f09",
       "name": "一树廊院",
       "englishName": "Tree Court Residence",
       "location": "",
@@ -370,11 +369,11 @@
       "order": 11,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "acc97bbe-037a-41c5-b4d2-245c9da12c24",
-      "revision": "3a160adb-1c07-4cc3-a456-431d70023c99",
       "name": "橘园坡宅",
       "englishName": "Orchard Terrace House",
       "location": "",
@@ -401,11 +400,11 @@
       "order": 12,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "95d31867-0324-48e7-abd1-42663d5d6d35",
-      "revision": "7f6d221e-d8b8-4b19-9ff0-eade28cedf38",
       "name": "木格栅庭院宅",
       "englishName": "Timber Screen Court House",
       "location": "",
@@ -432,11 +431,11 @@
       "order": 13,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "419b3fa3-22c0-4d8c-a42c-4c87f4db9dc0",
-      "revision": "3c469cfe-9e60-43ac-937a-d382686c537f",
       "name": "林缘叠台别墅",
       "englishName": "Forest Edge Terrace Villa",
       "location": "",
@@ -463,11 +462,11 @@
       "order": 14,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "aff22d33-919e-40b4-95c5-5c194456fa45",
-      "revision": "0b9ba9a1-1470-4158-88e4-49831313b6a7",
       "name": "湖岸低檐别墅",
       "englishName": "Lakeside Eaves Villa",
       "location": "",
@@ -494,11 +493,11 @@
       "order": 15,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "66303720-bb31-4102-8abd-211d93363d03",
-      "revision": "e6775f36-a2be-4ff6-8a67-b5537c897325",
       "name": "双翼山居",
       "englishName": "Twin Wing Hillside Residence",
       "location": "",
@@ -525,11 +524,11 @@
       "order": 16,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     },
     {
       "id": "d96a601e-e8cb-43ec-99a8-8b9435167a6d",
-      "revision": "7d6a0466-218a-4a0c-85b4-9ab2d1320389",
       "name": "合院松庭",
       "englishName": "Pine Court Residence",
       "location": "",
@@ -556,9 +555,9 @@
       "order": 17,
       "featured": false,
       "published": true,
-      "sample": true
+      "sample": true,
+      "revision": "1797484237178101900"
     }
   ],
-  "updatedAt": "2026-12-16T02:46:55Z",
-  "orderRevision": "1796647385384954200"
+  "revision": "1797484237178101900"
 }

@@ -534,3 +534,19 @@ dialog details p {
   :root { scroll-behavior: auto; }
   .project-cover img { transition: none; }
 }
+
+.hero{overflow:clip}.nav nav{flex-wrap:wrap;row-gap:4px}.nav nav a{white-space:nowrap}
+#film{display:block;width:100%;max-height:85vh;background:#171917;margin-bottom:40px;border-radius:12px}
+.custom-section{padding-block:80px}.custom-section p{white-space:pre-wrap;line-height:1.9;max-width:68ch}
+.hero h1,.brand,.section-title,.members,.detail,.custom-section{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.project-cover img,.gallery img,#project-detail[open]{animation:none!important;transition:none!important}}
+
+
+.inner-page .hero{min-height:126px!important}
+.inner-page :is(.work,.about,.hero-content,#hero-project){display:none!important}
+.inner-page .custom-section h2{margin:40px 0 24px}
+.inner-page .custom-section p{font-size:18px}
+@media(max-width:730px){.inner-page .hero{min-height:172px!important}}
+.nav nav{max-width:50vw}
+@media(max-width:730px){.nav nav{max-width:100%}}
+

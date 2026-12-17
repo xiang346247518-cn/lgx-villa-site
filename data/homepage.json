@@ -38,7 +38,7 @@
       },
       "bio": {
         "zh": "17年建筑设计工作经验，曾在UA国际等一线设计公司，任资深设计主创，长期从事大型公共建筑与住宅设计。",
-        "en": ""
+        "en": "17 years of experience in architectural design. He once worked at leading design firms including UA International as a senior design principal, focusing on large-scale public buildings and residential design for a long time."
       },
       "link": {
         "zh": "",
@@ -47,5 +47,13 @@
       "url": ""
     }
   ],
-  "revision": "1796648323352049900"
+  "design": {
+    "desktop": {
+      "top": 18,
+      "left": 0
+    },
+    "hero": "acc97bbe-037a-41c5-b4d2-245c9da12c24",
+    "pages": []
+  },
+  "revision": "1797484237178101900"
 }

@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
+  <meta charset="utf-8"><link rel="icon" href="assets/identity.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#242922">
   <meta name="description" content="吕国祥团队私宅与别墅设计作品集。按建筑面积浏览项目。">
   <title>LGX 私宅别墅设计</title>
-  <link rel="stylesheet" href="assets/site.css?v=detail-20261216">
-  <script type="module" src="assets/villa.mjs?v=detail-20261216"></script>
+  <link rel="stylesheet" href="assets/site.css?v=visual-1217">
+  <script type="module" src="assets/villa.mjs?v=visual-1217"></script>
 </head>
 <body>
   <a class="skip" href="#work" data-zh="跳转至作品" data-en="Skip to projects">跳转至作品</a>
@@ -59,7 +59,7 @@
   </main>
   <footer class="footer wrap">
     <a class="brand" href="#top"><strong>LGX</strong><span data-site-name>私宅别墅设计</span></a>
-    <a href="admin/" id="studio-link" data-zh="本地资料管理" data-en="Local studio" hidden>本地资料管理</a>
+    <a href="edit/" id="studio-link" data-zh="编辑网站" data-en="Local studio" hidden>本地资料管理</a>
   </footer>
   <dialog id="project-detail" aria-labelledby="project-title">
     <header class="detail-bar glass">
@@ -86,6 +86,7 @@
           </details>
         </div>
       </div>
+      <video controls playsinline preload="metadata" id="film" hidden></video>
       <div class="album-title">
         <h3 data-zh="项目影像" data-en="Project gallery">项目影像</h3>
         <span id="album-count"></span>
